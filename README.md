@@ -43,10 +43,17 @@ python skill/tacz-gun-skin/scripts/build_tacz_skin.py --src 源枪包.zip --src-
 python skill/tacz-gun-skin/scripts/verify_pack.py --pack ./out/xxx.zip --client <...>
 ```
 
-## 五、未纳入仓库的大文件
+## 五、大文件（走 Release）
 
-`BF656_五包总整合_vXX.zip` 单个体积约 **396–402 MB**，超出 GitHub 单文件 100 MB 限制，故不放在仓库历史里；如需分发请走 **Releases** 附件（单文件上限 2 GB）。
+主整合包单个体积约 396–402 MB，超出 GitHub 单文件 100 MB 限制，因此不放在仓库历史里，改由 Releases 提供：
 
+| 版本 | 文件 | 下载 |
+|---|---|---|
+| v51 | BF656 五包总整合（77 套） | [BF656_Wubao_Zongzhenghe_v51.zip](https://github.com/KK4436/battlefield656-/releases/download/v51/BF656_Wubao_Zongzhenghe_v51.zip) |
+
+Release 页面：https://github.com/KK4436/battlefield656-/releases/tag/v51
+
+> 附件名用拼音，是因为 GitHub 会清洗附件名里的非 ASCII 字符（中文会被替换成点号）；内容与本地 MC/00_当前交付/BF656_五包总整合_v51.zip 完全一致。
 ## 六、许可与来源说明
 
 - 枪械模型/贴图/动画的原始版权归各自作者（RSWS、NPGP、PGW、GLACIER、蔚蓝档案等），本仓库仅做**适配、整合与移植**，不含重新分发原包全文。
